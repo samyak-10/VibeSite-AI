@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="VibeSite AI - Turn your ideas into beautiful websites using AI.">
+
+    <title>VibeSite AI | Build with Ideas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- Navigation -->
+    <header class="header">
+
+        <a href="/" class="brand">
+            <div class="brand-icon">V</div>
+
+            <div class="brand-info">
+                <h1>VibeSite</h1>
+                <span>AI WEBSITE BUILDER</span>
+            </div>
+        </a>
+
+        <div class="header-right">
+
+            <div class="status">
+                <span class="status-dot"></span>
+                <span>AI Assistant</span>
+            </div>
+
+            <div class="header-divider"></div>
+
+            <button id="new-chat-button" class="new-chat-button">
+                <span>+</span> New Project
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                YOUR IDEAS, BUILT WITH AI
+                <span class="eyebrow-line"></span>
+            </div>
+
+            <h2>
+                Turn your ideas into
+                <span>websites.</span>
+            </h2>
+
+            <p class="welcome-description">
+                Describe what you have in mind. VibeSite AI will plan,
+                design and build your website for you.
+            </p>
+
+        </section>
+
+
+        <!-- Website Prompt Area -->
+        <section class="builder-section">
+
+            <div class="builder-label">
+                <div>
+                    <span class="label-number">01</span>
+                    <span>START WITH AN IDEA</span>
+                </div>
+
+                <span class="label-hint">No coding required</span>
+            </div>
+
+
+            <div class="chat-container">
+
+                <div class="chat-header">
+
+                    <div class="chat-heading">
+                        <div class="chat-icon">✳</div>
+
+                        <div>
+                            <h3>What would you like to build?</h3>
+                            <p>Describe your website in your own words.</p>
+                        </div>
+                    </div>
+
+                    <span class="ai-badge">AI POWERED</span>
+
+                </div>
+
+
+                <!-- Chat Messages -->
+                <div id="chat-messages" class="chat-messages" aria-live="polite">
+
+                    <div class="message assistant-message">
+
+                        <div class="avatar">V</div>
+
+                        <div class="message-content">
+
+                            <div class="message-name">VibeSite AI</div>
+
+                            <div class="message-bubble">
+                                Hello! I'm VibeSite AI.
+
+                                Tell me what kind of website you want to create.
+                                I'll help turn your idea into a working website.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Typing Indicator -->
+                <div id="typing-indicator" class="typing-indicator" hidden>
+                    <span class="typing-dot"></span>
+                    VibeSite AI is working on your request...
+                </div>
+
+
+                <!-- Prompt Input -->
+                <form id="chat-form" class="chat-input-area">
+
+                    <textarea
+                            id="message-input"
+                            placeholder="Describe the website you want to create..."
+                            maxlength="2000"
+                            rows="3"
+                            autocomplete="off"
+                            required
+                    ></textarea>
+
+                    <div class="input-footer">
+
+                        <span class="input-hint">
+                            Be as descriptive as you like.
+                        </span>
+
+                        <button type="submit" id="send-button">
+                            <span>Generate</span>
+                            <span class="send-icon">↗</span>
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- Suggested Ideas -->
+            <div class="suggestions-section">
+
+                <div class="suggestions-heading">
+                    <span>NEED SOME INSPIRATION?</span>
+                    <span class="suggestion-subtitle">START WITH AN IDEA</span>
+                </div>
+
+                <div class="suggestions-grid">
+
+                    <button type="button" class="suggestion-card"
+                            data-prompt="Create a modern personal portfolio website for a software developer.">
+
+                        <span class="suggestion-icon">◫</span>
+
+                        <span class="suggestion-text">
+                            <strong>Portfolio</strong>
+                            <small>Showcase your work</small>
+                        </span>
+
+                        <span class="suggestion-arrow">↗</span>
+
+                    </button>
+
+
+                    <button type="button" class="suggestion-card"
+                            data-prompt="Create a professional business website with services, about us and contact sections.">
+
+                        <span class="suggestion-icon">⌂</span>
+
+                        <span class="suggestion-text">
+                            <strong>Business</strong>
+                            <small>Build your brand</small>
+                        </span>
+
+                        <span class="suggestion-arrow">↗</span>
+
+                    </button>
+
+
+                    <button type="button" class="suggestion-card"
+                            data-prompt="Create a modern landing page for a new technology product.">
+
+                        <span class="suggestion-icon">▤</span>
+
+                        <span class="suggestion-text">
+                            <strong>Landing Page</strong>
+                            <small>Make an impression</small>
+                        </span>
+
+                        <span class="suggestion-arrow">↗</span>
+
+                    </button>
+
+
+                    <button type="button" class="suggestion-card"
+                            data-prompt="Create a clean and elegant personal blog website with article cards and categories.">
+
+                        <span class="suggestion-icon">✎</span>
+
+                        <span class="suggestion-text">
+                            <strong>Personal Blog</strong>
+                            <small>Share your thoughts</small>
+                        </span>
+
+                        <span class="suggestion-arrow">↗</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <p class="disclaimer">
+                VibeSite AI generates website files based on your instructions.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-left">
+            <span class="footer-brand">VibeSite AI</span>
+            <span class="footer-divider">/</span>
+            <span>Built for creative ideas.</span>
+        </div>
+
+        <span class="footer-right">
+            Designed & Developed with care.
+        </span>
+
+    </footer>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
